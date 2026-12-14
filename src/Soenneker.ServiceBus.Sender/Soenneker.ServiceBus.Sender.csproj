@@ -45,6 +45,6 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.ServiceBus.Queue" Version="11.0.2514" />
-        <PackageReference Include="Soenneker.Dictionaries.Singletons" Version="11.0.169" />
+        <PackageReference Include="Soenneker.Dictionaries.Singletons" Version="11.0.170" />
     </ItemGroup>
 </Project>
